@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>penjualan Bulan desember</title>
+    <title>Data Toko</title>
     <style>
       body {
         font-family: Arial, sans-serif;
@@ -13,6 +13,9 @@
       }
       h1 {
         color: #3b8ea5;
+      }
+      h2 {
+        margin-top: 40px;
       }
       .bungkus {
         overflow-x: auto;
@@ -37,62 +40,150 @@
     </style>
   </head>
   <body>
-    <h1>Tabel Penjualan,     ArrafaStore</h1>
-    <div class="bungkus">
-      <table>
-        <thead>
-          <tr>
-            <th>Nama</th>
-            <th>Kota</th>
-            <th>Produk</th>
-            <th>Jumlah</th>
-            <th>Total</th>
-            <th>keterangan</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Arrafa</td>
-            <td>Yogyakarta</td>
-            <td>Pulpen</td>
-            <td>2</td>
-            <td>10000</td>
-            <td>Baru</td>
-          </tr>
-          <tr>
-            <td>Ujang</td>
-            <td>Jakarta</td>
-            <td>Buku</td>
-            <td>1</td>
-            <td>15000</td>
-            <td>baru</td>
-          </tr>
-          <tr>
-            <td>Rina</td>
-            <td>Bandung</td>
-            <td>Penghapus</td>
-            <td>3</td>
-            <td>9000</td>
-            <td>Baru</td>
-          </tr>
-          <tr>
-            <td>asep</td>
-            <td>Bogor</td>
-            <td>penggaris</td>
-            <td>2</td>
-            <td>8000</td>
-            <td>Baru</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p>Total Penjualan Bulan Desember : RP.42000</p>
-    <P>keterangan :  
-      <ul>
-        <li>Termahal : Buku</li>
-        <li>Termurah : penggaris</li>
-        <li>Produk Terlaris : Penghapus</li>
-      </ul>
-    </P>
+    <h1>Data Toko</h1>
+
+    <section>
+      <p>ArrafaStore</p>
+      <h2>Data Pelanggan</h2>
+      <p>7 baris data.</p>
+      <div class="bungkus">
+        <table>
+          <thead>
+            <tr>
+              <th>PelangganID</th>
+              <th>Nama</th>
+              <th>Kota</th>
+              <th>Tanggal</th>
+              <th>Keterangan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>P01</td>
+              <td>reizal</td>
+              <td>balikpapan</td>
+              <td>2026-08-23</td>
+              <td>pelanggan baru</td>
+            </tr>
+            <tr>
+              <td>P02</td>
+              <td>bagas</td>
+              <td>batam</td>
+              <td>2026-11-17</td>
+              <td>Siap di kirim</td>
+            </tr>
+            <tr>
+              <td>P03</td>
+              <td>fadil</td>
+              <td>padang</td>
+              <td>2026-01-02</td>
+              <td>pending</td>
+            </tr>
+            <tr>
+              <td>P04</td>
+              <td>sobri</td>
+              <td>lampung</td>
+              <td>2026-11-25</td>
+              <td>Siap di kirim</td>
+            </tr>
+            <tr>
+              <td>P05</td>
+              <td>agus</td>
+              <td>aceh</td>
+              <td>2026-11-27</td>
+              <td>Siap di kirim</td>
+            </tr>
+            <tr>
+              <td>P06</td>
+              <td>viltin</td>
+              <td>pontianak</td>
+              <td>2026-11-20</td>
+              <td>pending</td>
+            </tr>
+            <tr>
+              <td>P07</td>
+              <td>van ho</td>
+              <td>batam</td>
+              <td>2026-11-12</td>
+              <td>Siap di kirim</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Keterangan: P = Pending, S = Siap di Kirim</p>
+        <p>Data diambil dari database toko online ArrafaStore</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Data Pesanan</h2>
+      <p>7 baris data.</p>
+      <div class="bungkus">
+        <table>
+          <thead>
+            <tr>
+              <th>PesananID</th>
+              <th>PelangganID</th>
+              <th>Produk</th>
+              <th>Jumlah</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1001</td>
+              <td>P01</td>
+              <td>lampu belajar</td>
+              <td>1</td>
+              <td>60000</td>
+            </tr>
+            <tr>
+              <td>1002</td>
+              <td>P02</td>
+              <td>Buku</td>
+              <td>10</td>
+              <td>55000</td>
+            </tr>
+            <tr>
+              <td>1003</td>
+              <td>P03</td>
+              <td>paket lengkap sekolah</td>
+              <td>1</td>
+              <td>50000</td>
+            </tr>
+            <tr>
+              <td>1004</td>
+              <td>P04</td>
+              <td>Hp rog</td>
+              <td>1</td>
+              <td>8500000</td>
+            </tr>
+            <tr>
+              <td>1005</td>
+              <td>P05</td>
+              <td>laptop asus</td>
+              <td>1</td>
+              <td>10000000</td>
+            </tr>
+            <tr>
+              <td>1006</td>
+              <td>P06</td>
+              <td>Keyboard</td>
+              <td>2</td>
+              <td>400000</td>
+            </tr>
+            <tr>
+              <td>1007</td>
+              <td>P07</td>
+              <td>Headset</td>
+              <td>1</td>
+              <td>300000</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Hasil Akhir: 7 pesanan</p>
+        <p>Semua Pesana Di Total di harga : 19.365.000</p>
+        <p>Dengan yang termahal : laptop asus</p>
+      </div>
+    </section>
   </body>
 </html>
